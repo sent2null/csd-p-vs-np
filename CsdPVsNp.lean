@@ -1,1 +1,2 @@
-import CsdPVsNp.Basic
+import CsdPVsNp.Statement
+import CsdPVsNp.TripartiteRegime
